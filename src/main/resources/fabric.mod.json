@@ -3,13 +3,14 @@
 	"id": "custom-model-armour",
 	"version": "${version}",
 	"name": "Custom model armour",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Shows custom hat models on worn helmets for players who have the server resource pack. Everyone else sees an ordinary helmet. Server-side only.",
 	"authors": [
-		"Me!"
+		"LeSynz"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/LeSynz/custom-model-armour",
+		"sources": "https://github.com/LeSynz/custom-model-armour",
+		"issues": "https://github.com/LeSynz/custom-model-armour/issues"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/custom-model-armour/icon.png",

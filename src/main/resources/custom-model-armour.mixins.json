@@ -3,7 +3,9 @@
 	"package": "xyz.synz.cma.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
-		"ExampleMixin"
+		"PackStatusMixin",
+		"EquipmentInterceptMixin",
+		"CreativeSlotGuardMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
